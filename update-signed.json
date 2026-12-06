@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "ts": 1796369603,
-  "latest": "5.3.1",
-  "min": "5.3.1",
-  "graceDays": 3,
+  "ts": 1796537866,
+  "latest": "5.4.2",
+  "min": "5.4.2",
+  "graceDays": 1,
   "url": "https://discord.gg/NXUj89JHBB",
   "notes": "⚠️ บังคับอัปเดตภายใน 24 ชั่วโมง หากไม่อัปเดต โปรแกรมจะถูกล็อกทันทีจนกว่าจะอัปเดตเสร็จ",
-  "sig": "r7Ocxp23Umqr30m1jLslRnLOGv6_uQjZDrMZTQxN_9knNFX_e6EQkMoveAUctSbaVQSM1J-A9Hg2PD4kPlCiBA"
+  "sig": "UVLVpPqp5I84hupaNsp4GHhFClkaWbAG3Lm13Ulfs9cdG9fbHZUh-aMsFyvrZhzDTu3CiWRpBknazf4RBDSpBw"
 }
