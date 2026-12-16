@@ -1,15 +1,15 @@
 {
   "v": 1,
-  "ts": 1797149488,
-  "latest": "5.4.10",
-  "min": "5.4.10",
+  "ts": 1797424134,
+  "latest": "5.4.11",
+  "min": "",
   "graceDays": 0,
   "url": "https://discord.gg/NXUj89JHBB",
   "notes": "⚠️ บังคับอัปเดตภายใน 3 ชั่วโมง หากไม่อัปเดต โปรแกรมจะถูกล็อกทันทีจนกว่าจะอัปเดตเสร็จ",
-  "sig": "wzIn-s7ncGwAEykzSNXdRz8H9i3CKW2GeMKa1lgUly-iTwsMNune4NU7OExzqqFEGDu_MaiK2BcXEQR8cAIJCA",
+  "sig": "lo7Wrhbm2vXdgSTzLA0l-VugzQCj7JAxvpaJ-AuHY5CPEsfO0mPk8YGeIY2dE78iUKVkdUWz0Kh0DEXZI7RlCw",
   "force": {
-    "min": "5.4.10",
-    "until": 1797149446
+    "min": "5.4.11",
+    "until": 1797440370
   },
-  "sig2": "NEL5ASA_kEtt0EcEXcKY3fxIU58_r0YGTuQ_TJq82RIgMMi3v3UjRHRWIrp9_Jvn2TiRsR27QA27Y8tsm8AaAQ"
+  "sig2": "RLOZIrxS_TRlCC0RbgyGgynJAym0f5XZhSVm_X27CJ_qoEsfPACOKMOPt_SuCHnjkD_wQUToibyejXcaFofFDQ"
 }
