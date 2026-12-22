@@ -1,15 +1,10 @@
 {
   "v": 1,
-  "ts": 1797442208,
-  "latest": "5.4.13",
-  "min": "5.4.13",
+  "ts": 1797936141,
+  "latest": "5.5.0",
+  "min": "",
   "graceDays": 0,
   "url": "https://discord.gg/NXUj89JHBB",
-  "notes": "⚠️ อัปเดตด่วน",
-  "sig": "m6yHDtofIDc7i1Q25TfO5nSa3Mo_dyyq1R32bVuIglaaCAqXhAXlvYD70zMjKfHrf6lE5V0OtKY-y3PoPX5DDw",
-  "force": {
-    "min": "5.4.13",
-    "until": 1797442208
-  },
-  "sig2": "yoYvVDBB72GwLxhBCaGr5WHre0REjKxU_peBNM0CiMvIgtWc0tLR4TlEV_VnhLE6rPLetEuzgDStoHQn2pE8CA"
+  "notes": "⚠️ อัปเดตเวอร์ชั่นใหม่ได้แล้วตอนนี้!!",
+  "sig": "f2Ik0Z9BSLzwBR7Qowf2lPW0HebM6jPsdhtoLZXQRe7d4hnVDqscbg9RHywZCYn3IC-NqOJyFlqcLGMJeqGECw"
 }
